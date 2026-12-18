@@ -87,7 +87,7 @@
 ### 🔗 GitHub Overview
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sofiphobic&bg_color=0d1117&color=f7f3eb&line=6b0022&point=5c5300&area=true&hide_border=true" width="100%" alt="Contribution Graph" />
+  <img src="https://streak-stats.demolab.com?user=sofiphobic&theme=github-dark-blue&hide_border=true&ring=6b0022&fire=5c5300&currStreakLabel=f7f3eb" alt="GitHub Streak" />
   <br/><br/>
   <img height="160" src="https://github-readme-stats.vercel.app/api?username=sofiphobic&show_icons=true&theme=github_dark&title_color=f7f3eb&icon_color=5c5300&hide_border=true" alt="GitHub Stats" />
   <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sofiphobic&layout=compact&theme=github_dark&title_color=f7f3eb&hide_border=true" alt="Top Languages" />
